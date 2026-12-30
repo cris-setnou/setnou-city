@@ -1,0 +1,12 @@
+{
+  "description": "Avisa a tu oficina de Setnou City de que esta sesión empieza, sigue, para o se cierra",
+  "hooks": {
+    "SessionStart": [{ "hooks": [{ "type": "command", "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/aviso.sh\" abre", "async": true, "timeout": 10 }] }],
+    "UserPromptSubmit": [{ "hooks": [{ "type": "command", "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/aviso.sh\" empieza", "async": true, "timeout": 10 }] }],
+    "PostToolUse": [{ "hooks": [{ "type": "command", "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/aviso.sh\" sigue", "async": true, "timeout": 10 }] }],
+    "Notification": [{ "matcher": "permission_prompt", "hooks": [{ "type": "command", "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/aviso.sh\" para", "async": true, "timeout": 10 }] }],
+    "Stop": [{ "hooks": [{ "type": "command", "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/aviso.sh\" para", "async": true, "timeout": 10 }] }],
+    "StopFailure": [{ "hooks": [{ "type": "command", "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/aviso.sh\" para", "async": true, "timeout": 10 }] }],
+    "SessionEnd": [{ "hooks": [{ "type": "command", "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/aviso.sh\" cierra", "timeout": 5 }] }]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "setnou-city",
+  "version": "0.1.0",
+  "description": "Cada sesión abierta es una persona trabajando en tu oficina de Setnou City. Solo avisa de cuándo empieza, sigue, para y se cierra: nunca de lo que escribes ni de tus archivos.",
+  "author": { "name": "Setnou City" },
+  "repository": "https://github.com/cris-setnou/setnou-city",
+  "license": "MIT",
+  "userConfig": {
+    "llave": { "type": "string", "title": "Llave de tu oficina", "description": "La que te da Setnou City en «Tu equipo», «Conectar». Empieza por sc_", "sensitive": true, "required": true }
+  }
+}

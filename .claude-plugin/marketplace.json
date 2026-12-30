@@ -1,0 +1,8 @@
+{
+  "name": "setnou",
+  "description": "Lo que Setnou City instala en tu Claude Code",
+  "owner": { "name": "Setnou City" },
+  "plugins": [
+    { "name": "setnou-city", "source": "./setnou-city", "description": "Cada sesión abierta es una persona trabajando en tu oficina de Setnou City. Solo avisa de cuándo empieza, sigue, para y se cierra." }
+  ]
+}
